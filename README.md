@@ -37,6 +37,11 @@ A supporting data-analysis project using SQL and IBM Db2 for i in a simulated wa
 
 **Demonstrates:** SQL querying, inventory variance analysis, aggregations, relational database concepts, and operational reporting. This is a data/database project, not a cybersecurity monitoring project.
 
+### 4. [DeVry Cybersecurity Labs](https://github.com/Lilloon1989/Lilloon1989/tree/main/devry-cybersecurity-labs)
+A collection of academic cybersecurity lab write-ups covering credential security with Mimikatz, vulnerability assessment with Nessus, network enumeration with enum4linux, Windows security testing with Metasploit, and RSA key-pair generation with OpenSSL.
+
+**Demonstrates:** exposure to core cybersecurity tools and concepts, defensive takeaways, security awareness, and technical documentation.
+
 ## Current Learning Goals
 
 - Build confidence investigating Windows security events.
